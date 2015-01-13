@@ -1,0 +1,1 @@
+Files in recursive directories of main folder will be discovered and processed according flume messages. Specially intended for huge files.
